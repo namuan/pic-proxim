@@ -2,7 +2,8 @@
 
 A minimal macOS Swift CLI to find “near-duplicate” photos using Apple’s Vision feature prints (`VNGenerateImageFeaturePrintRequest`).
 
-This is a simple prototype inspired by `PLAN.txt`:
+Original: https://shutterslim.com/blog/2026/01/18/vision-framework-image-similarity/
+
 - Groups images by time proximity (default: 10 minutes)
 - Computes Vision feature prints per image
 - Compares feature prints only within each time cluster
